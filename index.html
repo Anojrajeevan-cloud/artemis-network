@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARTEMIS NETWORK | AI-Powered Digital Business Services</title>
+  <meta name="description" content="ARTEMIS NETWORK provides AI-powered digital marketing, smart websites, WhatsApp automation, branding, social media growth, and business visibility solutions." />
+  <style>
+    :root {
+      --bg: #020817;
+      --bg-2: #07142c;
+      --card: rgba(255, 255, 255, 0.08);
+      --card-2: rgba(255, 255, 255, 0.12);
+      --blue: #007bff;
+      --royal: #0047ff;
+      --cyan: #38bdf8;
+      --gold: #f5c542;
+      --text: #ffffff;
+      --muted: #b8c7e0;
+      --border: rgba(255, 255, 255, 0.16);
+      --shadow: 0 24px 80px rgba(0, 78, 255, 0.28);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body {
+      background:
+        radial-gradient(circle at top left, rgba(0, 123, 255, 0.24), transparent 35%),
+        radial-gradient(circle at top right, rgba(56, 189, 248, 0.14), transparent 30%),
+        linear-gradient(135deg, #020817 0%, #061124 48%, #020817 100%);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    .nav { position: sticky; top: 0; z-index: 100; backdrop-filter: blur(18px); background: rgba(2, 8, 23, 0.78); border-bottom: 1px solid var(--border); }
+    .nav-inner { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 210px; }
+    .logo-box {
+      width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--royal), var(--cyan));
+      box-shadow: 0 0 30px rgba(0, 123, 255, 0.55); font-weight: 900; letter-spacing: -1px;
+    }
+    .brand-title { font-size: 18px; font-weight: 900; letter-spacing: 0.5px; }
+    .brand-subtitle { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; color: var(--muted); font-size: 14px; }
+    .nav-links a:hover { color: #fff; }
+    .nav-cta {
+      padding: 12px 18px; border-radius: 999px; background: linear-gradient(135deg, var(--royal), var(--cyan));
+      color: #fff; font-weight: 800; box-shadow: 0 12px 32px rgba(0, 123, 255, 0.35); white-space: nowrap;
+    }
+    .hero { min-height: 88vh; display: grid; align-items: center; padding: 72px 0 56px; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 42px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.09);
+      color: #dff6ff; font-size: 13px; font-weight: 700; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: clamp(42px, 7vw, 82px); line-height: 0.95; letter-spacing: -3px; margin-bottom: 22px; }
+    .hero h1 span {
+      color: transparent; background: linear-gradient(135deg, #ffffff, #7dd3fc, #0b74ff);
+      -webkit-background-clip: text; background-clip: text;
+    }
+    .hero p { font-size: 18px; line-height: 1.7; color: var(--muted); max-width: 680px; margin-bottom: 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 34px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px;
+      padding: 14px 22px; border-radius: 16px; font-weight: 900; border: 1px solid var(--border); transition: 0.25s ease;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--royal), var(--cyan)); box-shadow: var(--shadow); }
+    .btn-secondary { background: rgba(255, 255, 255, 0.08); color: #eaf6ff; }
+    .btn:hover { transform: translateY(-3px); }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 650px; }
+    .stat { padding: 16px; border-radius: 18px; background: rgba(255, 255, 255, 0.07); border: 1px solid var(--border); }
+    .stat strong { display: block; font-size: 24px; color: #fff; margin-bottom: 4px; }
+    .stat span { color: var(--muted); font-size: 13px; }
+    .hero-card {
+      border: 1px solid var(--border); background: linear-gradient(145deg, rgba(0, 71, 255, 0.18), rgba(255, 255, 255, 0.06)), rgba(255, 255, 255, 0.06);
+      border-radius: 34px; padding: 28px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+    }
+    .hero-card::before { content: ""; position: absolute; inset: -80px -80px auto auto; width: 210px; height: 210px; border-radius: 50%; background: rgba(56, 189, 248, 0.28); filter: blur(14px); }
+    .system-panel {
+      position: relative; border-radius: 28px; min-height: 430px; padding: 24px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.04)), radial-gradient(circle at center, rgba(0,123,255,0.22), transparent 55%);
+      border: 1px solid rgba(255, 255, 255, 0.18); overflow: hidden;
+    }
+    .orbit { position: absolute; border: 1px solid rgba(125, 211, 252, 0.22); border-radius: 50%; inset: 82px; }
+    .orbit.two { inset: 44px; } .orbit.three { inset: 128px; }
+    .core {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 150px; height: 150px; border-radius: 36px;
+      display: grid; place-items: center; text-align: center; background: linear-gradient(135deg, #0047ff, #38bdf8);
+      box-shadow: 0 0 70px rgba(56, 189, 248, 0.45); font-weight: 900; line-height: 1.15;
+    }
+    .node {
+      position: absolute; padding: 10px 12px; border-radius: 999px; background: rgba(2, 8, 23, 0.82);
+      border: 1px solid rgba(125, 211, 252, 0.28); font-size: 12px; font-weight: 800; color: #eaf6ff;
+    }
+    .n1 { top: 34px; left: 28px; } .n2 { top: 70px; right: 28px; } .n3 { bottom: 74px; left: 30px; }
+    .n4 { bottom: 38px; right: 28px; } .n5 { top: 50%; left: 18px; } .n6 { top: 48%; right: 20px; }
+    section { padding: 82px 0; }
+    .section-head { max-width: 780px; margin: 0 auto 38px; text-align: center; }
+    .section-kicker { color: var(--cyan); font-weight: 900; letter-spacing: 2px; font-size: 12px; text-transform: uppercase; margin-bottom: 12px; }
+    .section-head h2 { font-size: clamp(30px, 4.6vw, 54px); letter-spacing: -1.6px; margin-bottom: 16px; }
+    .section-head p { color: var(--muted); font-size: 17px; line-height: 1.7; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .service-card, .package-card, .step-card, .contact-card {
+      border: 1px solid var(--border); background: rgba(255, 255, 255, 0.07); border-radius: 26px; padding: 24px; transition: 0.25s ease;
+    }
+    .service-card:hover, .package-card:hover, .step-card:hover { transform: translateY(-5px); background: rgba(255, 255, 255, 0.105); box-shadow: 0 18px 60px rgba(0, 78, 255, 0.18); }
+    .icon { width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center; background: rgba(56, 189, 248, 0.13); border: 1px solid rgba(56, 189, 248, 0.28); margin-bottom: 18px; font-size: 22px; }
+    .service-card h3, .package-card h3, .step-card h3 { font-size: 20px; margin-bottom: 12px; }
+    .service-card p, .step-card p { color: var(--muted); line-height: 1.65; font-size: 15px; }
+    .dark-band { background: rgba(0, 0, 0, 0.22); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .packages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .package-card { position: relative; overflow: hidden; }
+    .package-card.featured { border-color: rgba(245, 197, 66, 0.52); box-shadow: 0 22px 80px rgba(245, 197, 66, 0.12); }
+    .badge { display: inline-block; padding: 7px 10px; border-radius: 999px; background: rgba(245, 197, 66, 0.13); color: #ffe699; border: 1px solid rgba(245, 197, 66, 0.3); font-size: 11px; font-weight: 900; margin-bottom: 14px; }
+    .price { font-size: 30px; font-weight: 900; margin: 12px 0 14px; }
+    .price small { font-size: 13px; color: var(--muted); font-weight: 500; }
+    .package-card ul { list-style: none; display: grid; gap: 11px; color: var(--muted); font-size: 14px; line-height: 1.45; margin-bottom: 22px; }
+    .package-card li::before { content: "✓"; color: var(--cyan); font-weight: 900; margin-right: 8px; }
+    .process { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .step-number { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--royal), var(--cyan)); font-weight: 900; margin-bottom: 18px; }
+    .clients-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .client-pill {
+      padding: 16px; min-height: 74px; border-radius: 20px; display: grid; place-items: center; text-align: center;
+      background: rgba(255, 255, 255, 0.07); border: 1px solid var(--border); color: #eaf6ff; font-weight: 800; font-size: 14px;
+    }
+    .contact-wrap { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 22px; align-items: stretch; }
+    .contact-card h2 { font-size: clamp(30px, 4vw, 52px); letter-spacing: -1.3px; margin-bottom: 18px; }
+    .contact-card p { color: var(--muted); line-height: 1.7; margin-bottom: 22px; }
+    .form { display: grid; gap: 14px; }
+    .form input, .form textarea, .form select { width: 100%; border: 1px solid var(--border); background: rgba(255, 255, 255, 0.08); color: #fff; border-radius: 16px; padding: 15px 16px; outline: none; font-size: 15px; }
+    .form input::placeholder, .form textarea::placeholder { color: rgba(255,255,255,0.55); }
+    .form textarea { min-height: 120px; resize: vertical; }
+    footer { padding: 34px 0; border-top: 1px solid var(--border); color: var(--muted); text-align: center; background: rgba(0,0,0,0.2); }
+    .whatsapp-float {
+      position: fixed; right: 18px; bottom: 18px; z-index: 200; width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center;
+      background: #25D366; color: #fff; font-size: 28px; box-shadow: 0 16px 46px rgba(37, 211, 102, 0.45); border: 3px solid rgba(255,255,255,0.85);
+    }
+    .language-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+    .language-bar button { border: 1px solid var(--border); color: #fff; background: rgba(255,255,255,0.08); border-radius: 999px; padding: 9px 12px; cursor: pointer; font-weight: 800; }
+    .language-bar button.active { background: linear-gradient(135deg, var(--royal), var(--cyan)); }
+    @media (max-width: 980px) {
+      .hero-grid, .contact-wrap { grid-template-columns: 1fr; }
+      .grid-3, .packages, .process { grid-template-columns: repeat(2, 1fr); }
+      .clients-grid { grid-template-columns: repeat(3, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 640px) {
+      .nav-inner { height: auto; padding: 14px 0; }
+      .nav-cta { display: none; }
+      .hero { padding-top: 44px; }
+      .hero h1 { letter-spacing: -1.6px; }
+      .stats, .grid-3, .packages, .process, .clients-grid { grid-template-columns: 1fr; }
+      .system-panel { min-height: 360px; }
+      .node { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="ARTEMIS NETWORK Home">
+        <div class="logo-box">AN</div>
+        <div>
+          <div class="brand-title">ARTEMIS NETWORK</div>
+          <div class="brand-subtitle">AI-Powered Business Services</div>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#process">Strategy</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="https://wa.me/94773691604?text=Hi%20ARTEMIS%20NETWORK%2C%20I%20need%20a%20digital%20business%20setup." target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </nav>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="eyebrow">⚡ Build. Automate. Grow. Dominate.</div>
+          <h1 data-i18n="heroTitle">Powering Your <span>Digital Empire</span></h1>
+          <p data-i18n="heroText">ARTEMIS NETWORK helps businesses launch smarter, look premium, reach more customers, automate responses, and build a strong online sales system through AI-powered digital strategy.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/94773691604?text=Hi%20ARTEMIS%20NETWORK%2C%20I%20want%20to%20build%20my%20business%20online." target="_blank" rel="noopener" data-i18n="primaryBtn">Start My Digital Setup</a>
+            <a class="btn btn-secondary" href="#packages" data-i18n="secondaryBtn">View Packages</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>AI</strong><span data-i18n="stat1">Smart business systems</span></div>
+            <div class="stat"><strong>360°</strong><span data-i18n="stat2">Brand + marketing setup</span></div>
+            <div class="stat"><strong>24/7</strong><span data-i18n="stat3">WhatsApp lead flow</span></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="ARTEMIS NETWORK Digital Engine Visual">
+          <div class="system-panel">
+            <div class="orbit"></div><div class="orbit two"></div><div class="orbit three"></div>
+            <div class="core">ARTEMIS<br />NETWORK</div>
+            <div class="node n1">Websites</div><div class="node n2">Branding</div><div class="node n3">WhatsApp AI</div>
+            <div class="node n4">Social Media</div><div class="node n5">Google Maps</div><div class="node n6">Lead Funnels</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="dark-band">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="servicesKicker">Core Digital Services</div>
+          <h2 data-i18n="servicesTitle">Everything a modern business needs to enter the digital market.</h2>
+          <p data-i18n="servicesText">From social media setup to automation, ARTEMIS NETWORK builds the foundation, presentation, and lead system your business needs to grow faster.</p>
+        </div>
+        <div class="grid-3">
+          <article class="service-card"><div class="icon">🌐</div><h3>Smart Website Development</h3><p>Premium landing pages, business websites, client forms, QR-linked pages, and mobile-first digital profiles.</p></article>
+          <article class="service-card"><div class="icon">📱</div><h3>Social Media Management</h3><p>Facebook, Instagram, and TikTok setup, branding, content planning, campaign direction, and growth strategy.</p></article>
+          <article class="service-card"><div class="icon">🤖</div><h3>WhatsApp Automation</h3><p>Greeting messages, catalogs, lead collection, broadcast systems, labels, quick response structure, and customer flow.</p></article>
+          <article class="service-card"><div class="icon">🎨</div><h3>Branding & Creative Design</h3><p>Logo direction, posters, flyers, Facebook covers, Instagram designs, product visuals, and campaign creatives.</p></article>
+          <article class="service-card"><div class="icon">📍</div><h3>Google Business Visibility</h3><p>Google Business Profile setup, Maps visibility, SEO basics, contact optimization, and location-based customer reach.</p></article>
+          <article class="service-card"><div class="icon">🚀</div><h3>Digital Empire Strategy</h3><p>Market positioning, offer planning, content systems, customer journey mapping, and growth execution roadmaps.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="packagesKicker">Packages</div>
+          <h2 data-i18n="packagesTitle">Choose your growth level.</h2>
+          <p data-i18n="packagesText">Simple package structure for businesses that want to launch, grow, dominate, or build a complete digital empire.</p>
+        </div>
+        <div class="packages">
+          <article class="package-card"><span class="badge">STARTER</span><h3>Launch</h3><div class="price">LKR 33,000 <small>/ setup</small></div><ul><li>Basic brand positioning</li><li>Facebook / Instagram setup</li><li>WhatsApp Business basics</li><li>Starter post designs</li><li>Basic online presence plan</li></ul><a class="btn btn-secondary" href="https://wa.me/94773691604?text=I%20am%20interested%20in%20the%20ARTEMIS%20Launch%20Package." target="_blank" rel="noopener">Select Launch</a></article>
+          <article class="package-card"><span class="badge">GROWTH</span><h3>Growth</h3><div class="price">LKR 66,000 <small>/ setup</small></div><ul><li>Social media optimization</li><li>Landing page structure</li><li>WhatsApp catalog setup</li><li>QR customer funnel</li><li>30-day content direction</li></ul><a class="btn btn-secondary" href="https://wa.me/94773691604?text=I%20am%20interested%20in%20the%20ARTEMIS%20Growth%20Package." target="_blank" rel="noopener">Select Growth</a></article>
+          <article class="package-card featured"><span class="badge">POPULAR</span><h3>Domination</h3><div class="price">LKR 99,000 <small>/ setup</small></div><ul><li>Premium website landing page</li><li>Social campaign structure</li><li>Automation flow design</li><li>Google Business setup</li><li>Lead generation strategy</li></ul><a class="btn btn-primary" href="https://wa.me/94773691604?text=I%20am%20interested%20in%20the%20ARTEMIS%20Domination%20Package." target="_blank" rel="noopener">Select Domination</a></article>
+          <article class="package-card"><span class="badge">ELITE</span><h3>Empire</h3><div class="price">LKR 133,000 <small>/ setup</small></div><ul><li>Complete digital business setup</li><li>Website + automation + branding</li><li>Multi-platform growth system</li><li>Sales funnel planning</li><li>Business expansion roadmap</li></ul><a class="btn btn-secondary" href="https://wa.me/94773691604?text=I%20am%20interested%20in%20the%20ARTEMIS%20Empire%20Package." target="_blank" rel="noopener">Select Empire</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="dark-band">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="processKicker">Our Strategy</div>
+          <h2 data-i18n="processTitle">A clear path from invisible to unforgettable.</h2>
+          <p data-i18n="processText">We do not just design pages. We build a business flow: attention, trust, inquiry, follow-up, and conversion.</p>
+        </div>
+        <div class="process">
+          <article class="step-card"><div class="step-number">1</div><h3>Audit</h3><p>We study your business, offer, audience, competitors, current pages, and customer journey.</p></article>
+          <article class="step-card"><div class="step-number">2</div><h3>Position</h3><p>We create the right brand message, visual identity, offer angle, and market entry strategy.</p></article>
+          <article class="step-card"><div class="step-number">3</div><h3>Build</h3><p>We build your website, social pages, WhatsApp system, QR funnel, and visibility structure.</p></article>
+          <article class="step-card"><div class="step-number">4</div><h3>Scale</h3><p>We guide campaigns, content, automation, follow-up, and customer conversion for growth.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Industries</div>
+          <h2>Built for real businesses.</h2>
+          <p>ARTEMIS NETWORK supports brands that need better reach, stronger presentation, faster inquiries, and a smarter customer flow.</p>
+        </div>
+        <div class="clients-grid">
+          <div class="client-pill">Retail Shops</div><div class="client-pill">Event Management</div><div class="client-pill">Wedding Cards</div><div class="client-pill">Fashion Brands</div><div class="client-pill">Import & Export</div>
+          <div class="client-pill">Food Products</div><div class="client-pill">Service Businesses</div><div class="client-pill">Education</div><div class="client-pill">Personal Brands</div><div class="client-pill">Local Stores</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="dark-band">
+      <div class="container contact-wrap">
+        <div class="contact-card">
+          <div class="section-kicker">Contact</div>
+          <h2>Ready to build your digital empire?</h2>
+          <p>Send your business name, service details, logo, and goal. ARTEMIS NETWORK will guide your online launch with a clear strategy and strong digital system.</p>
+          <a class="btn btn-primary" href="https://wa.me/94773691604?text=Hi%20ARTEMIS%20NETWORK%2C%20I%20want%20to%20create%20a%20digital%20business%20system." target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <div class="language-bar" aria-label="Language buttons">
+            <button class="active" onclick="setLang('en', this)">English</button>
+            <button onclick="setLang('ta', this)">தமிழ்</button>
+            <button onclick="setLang('si', this)">සිංහල</button>
+          </div>
+        </div>
+        <div class="contact-card">
+          <form class="form" onsubmit="sendToWhatsApp(event)">
+            <input id="name" type="text" placeholder="Your name" required />
+            <input id="business" type="text" placeholder="Business name" required />
+            <select id="service" required>
+              <option value="">Select service</option>
+              <option>Smart Website Development</option>
+              <option>Social Media Management</option>
+              <option>WhatsApp Business Automation</option>
+              <option>Branding & Creative Design</option>
+              <option>Google Business Visibility</option>
+              <option>Complete Digital Empire Setup</option>
+            </select>
+            <textarea id="message" placeholder="Tell us what you need"></textarea>
+            <button class="btn btn-primary" type="submit">Send Inquiry to WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><strong>ARTEMIS NETWORK</strong> — AI-Powered Business Services. Built to launch, automate, and grow digital empires.</div></footer>
+  <a class="whatsapp-float" href="https://wa.me/94773691604?text=Hi%20ARTEMIS%20NETWORK" target="_blank" rel="noopener" aria-label="WhatsApp ARTEMIS NETWORK">☎</a>
+
+  <script>
+    const translations = {
+      en: {
+        eyebrow: "⚡ Build. Automate. Grow. Dominate.",
+        heroTitle: "Powering Your <span>Digital Empire</span>",
+        heroText: "ARTEMIS NETWORK helps businesses launch smarter, look premium, reach more customers, automate responses, and build a strong online sales system through AI-powered digital strategy.",
+        primaryBtn: "Start My Digital Setup", secondaryBtn: "View Packages", stat1: "Smart business systems",
+        stat2: "Brand + marketing setup", stat3: "WhatsApp lead flow", servicesKicker: "Core Digital Services",
+        servicesTitle: "Everything a modern business needs to enter the digital market.",
+        servicesText: "From social media setup to automation, ARTEMIS NETWORK builds the foundation, presentation, and lead system your business needs to grow faster.",
+        packagesKicker: "Packages", packagesTitle: "Choose your growth level.",
+        packagesText: "Simple package structure for businesses that want to launch, grow, dominate, or build a complete digital empire.",
+        processKicker: "Our Strategy", processTitle: "A clear path from invisible to unforgettable.",
+        processText: "We do not just design pages. We build a business flow: attention, trust, inquiry, follow-up, and conversion."
+      },
+      ta: {
+        eyebrow: "⚡ உருவாக்கு. தானியங்கி செய். வளர்த்து வெற்றி பெறு.",
+        heroTitle: "உங்கள் <span>டிஜிட்டல் பேரரசை</span> உருவாக்குகிறோம்",
+        heroText: "ARTEMIS NETWORK உங்கள் வியாபாரத்தை ஆன்லைனில் அழகாக காட்ட, அதிக வாடிக்கையாளர்களை அடைய, WhatsApp பதில்களை தானியங்கி செய்ய, மற்றும் விற்பனை அமைப்பை உருவாக்க உதவுகிறது.",
+        primaryBtn: "என் டிஜிட்டல் அமைப்பை தொடங்குங்கள்", secondaryBtn: "பேக்கேஜ்களை பார்க்க", stat1: "ஸ்மார்ட் வியாபார அமைப்புகள்",
+        stat2: "பிராண்ட் + மார்க்கெட்டிங் அமைப்பு", stat3: "WhatsApp லீட் ஓட்டம்", servicesKicker: "முக்கிய டிஜிட்டல் சேவைகள்",
+        servicesTitle: "ஒரு நவீன வியாபாரத்துக்கு டிஜிட்டல் சந்தையில் நுழைய தேவையான அனைத்தும்.",
+        servicesText: "சோஷியல் மீடியா அமைப்பிலிருந்து ஆட்டோமேஷன் வரை, ARTEMIS NETWORK உங்கள் வியாபார வளர்ச்சிக்கான அடித்தளத்தை உருவாக்குகிறது.",
+        packagesKicker: "பேக்கேஜ்கள்", packagesTitle: "உங்கள் வளர்ச்சி நிலையை தேர்வு செய்யுங்கள்.",
+        packagesText: "Launch, Growth, Domination, Empire — உங்கள் வியாபார இலக்கிற்கு ஏற்ப தெளிவான பேக்கேஜ்கள்.",
+        processKicker: "எங்கள் திட்டம்", processTitle: "காணப்படாத நிலையிலிருந்து நினைவில் நிற்கும் பிராண்டாக.",
+        processText: "நாங்கள் வெறும் பக்கம் வடிவமைப்பதில்லை. கவனம், நம்பிக்கை, விசாரணை, பின்தொடர்பு, விற்பனை ஆகிய முழு வியாபார ஓட்டத்தை உருவாக்குகிறோம்."
+      },
+      si: {
+        eyebrow: "⚡ ගොඩනඟන්න. ස්වයංක්‍රීය කරන්න. වර්ධනය කරන්න.",
+        heroTitle: "ඔබගේ <span>Digital Empire</span> බලවත් කරමු",
+        heroText: "ARTEMIS NETWORK ඔබගේ ව්‍යාපාරය ඔන්ලයින් දියත් කිරීම, ප්‍රිමියම් ලෙස පෙන්වීම, පාරිභෝගිකයන් වැඩිකර ගැනීම සහ WhatsApp automation මගින් sales system එකක් ගොඩනඟීමට උදව් කරයි.",
+        primaryBtn: "මගේ Digital Setup එක ආරම්භ කරන්න", secondaryBtn: "Packages බලන්න", stat1: "Smart business systems",
+        stat2: "Brand + marketing setup", stat3: "WhatsApp lead flow", servicesKicker: "Core Digital Services",
+        servicesTitle: "නවීන ව්‍යාපාරයකට Digital Market එකට ඇතුළු වීමට අවශ්‍ය සියල්ල.",
+        servicesText: "Social media setup සිට automation දක්වා, ARTEMIS NETWORK ඔබගේ ව්‍යාපාර වර්ධනයට අවශ්‍ය foundation එක ගොඩනඟයි.",
+        packagesKicker: "Packages", packagesTitle: "ඔබගේ growth level එක තෝරන්න.",
+        packagesText: "Launch, Growth, Domination, Empire — ඔබගේ ව්‍යාපාර ඉලක්කයට අනුව packages.",
+        processKicker: "Our Strategy", processTitle: "නොපෙනෙන තැනින් මතකයේ රැඳෙන brand එකක් දක්වා.",
+        processText: "අපි page design කිරීමෙන් නවතින්නේ නැහැ. Attention, trust, inquiry, follow-up, conversion යන business flow එකම ගොඩනඟනවා."
+      }
+    };
+    function setLang(lang, button) {
+      const selected = translations[lang];
+      document.querySelectorAll("[data-i18n]").forEach((element) => {
+        const key = element.getAttribute("data-i18n");
+        if (selected[key]) element.innerHTML = selected[key];
+      });
+      document.querySelectorAll(".language-bar button").forEach((btn) => btn.classList.remove("active"));
+      button.classList.add("active");
+    }
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const business = document.getElementById("business").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+      const text = `Hi ARTEMIS NETWORK,%0A%0AName: ${encodeURIComponent(name)}%0ABusiness: ${encodeURIComponent(business)}%0AService: ${encodeURIComponent(service)}%0AMessage: ${encodeURIComponent(message || "Please contact me with details.")}`;
+      window.open(`https://wa.me/94773691604?text=${text}`, "_blank");
+    }
+  </script>
+</body>
+</html>
